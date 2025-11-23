@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+motor
+punq
+pydantic
+python-dotenv     # optional
